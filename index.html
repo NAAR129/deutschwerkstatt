@@ -42,10 +42,15 @@ body{min-height:100vh;background:linear-gradient(155deg,#38666b 0%,#2b555b 45%,#
 .session>.progress>div{background:linear-gradient(90deg,#a4e4cb,#f4d293)}
 @media(max-width:620px){body{background:linear-gradient(155deg,#38666b 0%,#2b555b 45%,#20464c 100%)}}
 
-/* Version 3.4 – abwechslungsreiche Aufgaben und Lernzeit */
+/* Version 3.5 – Schreibwerkstatt mit Textlupe, Wortziel und lokaler Rückmeldung */
 .mix-box{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff2cb;color:#273e43;border:1px solid #f6db92;border-radius:12px;padding:17px 19px;margin-bottom:14px}.mix-box h3{color:#775212;margin-bottom:5px}.mix-box p{font-size:14px;max-width:570px}.mix-box .btn{flex:none;background:#6c4a16}.mix-box .btn:hover{background:#805a20}@media(max-width:620px){.mix-box{flex-direction:column;align-items:stretch;padding:15px}}
 .time-strip{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#d9ebe9;border:1px solid #c5dcd9;border-radius:12px;padding:8px 13px;margin:0 0 15px;color:#234e52;font-size:13px;font-weight:650}.time-strip button{display:inline-flex;align-items:center;gap:6px;color:#234e52;background:transparent;padding:4px 0;font-weight:700;font-size:13px}.time-strip strong{font-variant-numeric:tabular-nums;font-size:15px}.time-panel{margin-bottom:18px}.time-summary{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.time-summary>div{flex:1;min-width:125px;background:#e8f3f1;color:#254f53;border-radius:12px;padding:12px 14px}.time-summary strong{display:block;font-size:22px;font-variant-numeric:tabular-nums}.time-summary small{font-weight:600}.time-history{max-height:350px;overflow:auto}.time-history .listrow{align-items:center}.time-history b{font-variant-numeric:tabular-nums;white-space:nowrap}@media(max-width:480px){.time-strip{font-size:12px;padding:7px 10px}.time-strip strong{font-size:13px}.time-strip button{font-size:12px}.time-summary strong{font-size:19px}}
 .case-table tbody tr.case-masc td{background:#e2edfb;color:#204e85}.case-table tbody tr.case-fem td{background:#f8e4ed;color:#873766}.case-table tbody tr.case-neut td{background:#dff1e7;color:#246548}.case-table tbody tr.case-plural td{background:#fff0d4;color:#79510f}.case-table tbody td:first-child{font-weight:750;border-left:4px solid currentColor}.case-table tbody td{border-bottom:3px solid #fff}.case-table tbody td:last-child{border-right:0}
+
+/* Schreibwerkstatt */
+.writing-panel,.write-review,.write-selfcheck{margin-bottom:20px}.write-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}.write-heading .notice{margin:8px 0}.write-word-stat{background:#e8f3f1;color:#254f53;border:1px solid #d5e5e2;border-radius:12px;padding:12px 15px;min-width:190px;text-align:right}.write-word-stat strong{display:block;font-variant-numeric:tabular-nums;font-size:23px;letter-spacing:-.7px}.write-word-stat small{display:block;max-width:245px;line-height:1.35}.write-word-stat .goal-achieved{color:#17643e;font-weight:750}.write-progress{position:relative;height:9px;border-radius:6px;overflow:hidden;background:#e4e9e9;margin:14px 0 23px}.write-progress>div{height:100%;width:0;background:#467d94;transition:width .18s ease}.write-progress>div.goal-complete{background:#42895d}.write-goal-line{position:absolute;left:66.6667%;height:100%;width:2px;background:#1f4c51;top:0}.write-topic-label{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:650;margin-bottom:12px}.write-topic-label select{max-width:100%;border:1px solid var(--line);border-radius:8px;background:#fff;color:inherit;padding:9px;font-size:14px}.write-task{background:#edf4f3;border-left:4px solid #4f8586;color:#25494b;padding:12px 14px;border-radius:0 10px 10px 0;line-height:1.55}.writing-draft{min-height:290px;font:17px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;box-sizing:border-box;width:100%;margin:7px 0 12px}.write-actions{margin-top:5px}.write-actions .grow{min-width:160px}.write-review[hidden]{display:none!important}.write-review{scroll-margin-top:16px}.write-review-head{display:flex;justify-content:space-between;gap:15px;align-items:flex-start}.write-review-head .notice{margin-bottom:0}.write-total{display:block;flex-shrink:0;font-size:17px;color:#254f53;padding:9px 13px;background:#e8f3f1;border-radius:9px}.write-legend{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0 14px}.write-legend-item,.write-category{font-size:13px;font-weight:650;border-radius:6px;padding:6px 9px;display:inline-flex;gap:6px;align-items:center}.mark-red{--mark-bg:#fbe2e4;--mark-ink:#8f2d3d;--mark-border:#c23d53}.mark-blue{--mark-bg:#e2edfb;--mark-ink:#204e85;--mark-border:#3870b1}.mark-gold{--mark-bg:#fff0d4;--mark-ink:#79510f;--mark-border:#b47a20}.mark-violet{--mark-bg:#eee3fc;--mark-ink:#613b91;--mark-border:#8952c4}.write-legend-item,.write-category{background:var(--mark-bg);color:var(--mark-ink)}.write-preview{border:1px solid var(--line);border-radius:10px;background:#fffdf9;font:17px/2 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;padding:16px 18px;min-height:85px;margin-bottom:20px}.write-mark{display:inline;padding:1px 3px;border-radius:3px;background:var(--mark-bg);color:var(--mark-ink);box-shadow:inset 0 -2px var(--mark-border);font:inherit;text-align:inherit;white-space:pre-wrap;cursor:pointer;overflow-wrap:anywhere}.write-mark:hover{outline:2px solid var(--mark-border);outline-offset:1px}.write-issue-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.write-issue{border:1px solid var(--line);background:#fff;border-radius:10px;padding:13px;scroll-margin:20px;overflow-wrap:anywhere;min-width:0}.write-issue:focus{outline:2px solid #508b8d;outline-offset:2px}.write-issue-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px}.write-jump{background:none;color:#275d63;text-decoration:underline;font-size:12px;font-weight:700;line-height:1.3;padding:6px 0}.write-issue-original{font-size:17px;font-weight:650;margin:6px 0}.write-issue p:not(.write-issue-original){font-size:14px;line-height:1.5}.write-suggestion{margin-top:11px;background:#f1f5f3;border-radius:7px;padding:8px 10px;color:#245a47}.write-suggestion summary{cursor:pointer;font-size:13px;font-weight:700}.write-suggestion p{margin-top:5px;font-weight:650}.write-check-note{margin-top:16px}.write-check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 22px}.writing-panel .notice:last-child{margin-bottom:0}
+@media(max-width:620px){.write-heading{flex-direction:column;gap:6px}.write-word-stat{width:100%;text-align:left;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px}.write-word-stat strong{font-size:19px;white-space:nowrap}.write-word-stat small{font-size:12px;text-align:right}.write-topic-label{flex-direction:column;align-items:stretch;gap:7px}.write-topic-label select{width:100%;font-size:16px}.writing-draft{min-height:270px;font-size:16px}.write-review-head{flex-direction:column;gap:8px}.write-total{font-size:15px;padding:7px 10px}.write-legend{gap:6px}.write-legend-item{padding:5px 7px;font-size:12px}.write-preview{padding:13px;font-size:16px}.write-issue-list,.write-check-grid{grid-template-columns:1fr}.write-actions .btn{flex:1;min-width:0}.write-actions .grow{flex:1 0 100%}}
+
 </style></head><body><div class="shell"><header class="header"><button class="brand" id="brand" aria-label="Zur Startseite"><span class="logo" aria-hidden="true">dw<span>.</span></span><span><strong>DeutschWerkstatt</strong><small>Dein Deutsch-Lernatelier</small></span></button><nav class="nav" aria-label="Hauptnavigation"><button data-nav="home" class="active">Übersicht</button><button data-nav="review">Wiederholen</button><button data-nav="stats">Fortschritt</button><button data-nav="write">Schreibwerkstatt</button></nav></header><div class="time-strip"><span>Heute in der App: <strong id="todayTime">0 Min.</strong></span><button id="timeLink" aria-label="Meine Lernzeit im Lernjournal ansehen">Meine Lernzeit →</button></div><main id="app"></main><footer class="foot">DeutschWerkstatt · Dein Lernstand bleibt in diesem Browser.</footer></div>
 <script>
 'use strict';
@@ -60,7 +65,7 @@ const MODULES=[
 {id:'komma',name:'Komma & Nebensätze',icon:',',tone:'#d7f3f5',ink:'#087782',desc:'weil, ob, dass, als, wenn …',label:'Baustein 7',intro:'Erkenne Haupt- und Nebensätze.'},
 {id:'text',name:'Fehlerdetektiv',icon:'✎',tone:'#fff1c8',ink:'#855b12',desc:'Fehler in kurzen Texten und Balladenanalysen korrigieren',label:'Anwenden',intro:'Übertrage dein Wissen auf typische Sätze aus dem Deutschunterricht.'}
 ];
-const byId=Object.fromEntries(BANK.map(q=>[q.id,q]));const modBy=Object.fromEntries(MODULES.map(m=>[m.id,m]));const app=document.querySelector('#app');const key='deutschwerkstatt-v1';const empty=()=>({records:{},skills:{},sessions:[],draft:'',checks:[],lastDay:null,seen:{},dailyTime:{}});let data;let storageOk=true;try{const x=localStorage.getItem(key);data=x?Object.assign(empty(),JSON.parse(x)):empty();}catch(e){data=empty();storageOk=false;}
+const byId=Object.fromEntries(BANK.map(q=>[q.id,q]));const modBy=Object.fromEntries(MODULES.map(m=>[m.id,m]));const app=document.querySelector('#app');const key='deutschwerkstatt-v1';const empty=()=>({records:{},skills:{},sessions:[],draft:'',checks:[],lastDay:null,seen:{},dailyTime:{},writingTopic:0});let data;let storageOk=true;try{const x=localStorage.getItem(key);data=x?Object.assign(empty(),JSON.parse(x)):empty();}catch(e){data=empty();storageOk=false;}
 let session=null, chosenLevel=1, selectedModule='dativ', count=10;const day=86400000;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function save(){try{localStorage.setItem(key,JSON.stringify(data))}catch(e){storageOk=false}}
@@ -163,9 +168,342 @@ function feedback(q){const s=session;return `<div class="feedback ${s.good?'good
 function next(){let s=session;if(!s.checked)return;if(s.i===s.items.length-1){data.sessions.push({title:s.title,date:Date.now(),score:s.score,total:s.items.length});save();resultPage();return}s.i++;s.answer='';s.checked=false;s.hint=false;s.usedHint=false;s.opts=shuffled(s.items[s.i].options);markShown(s.items[s.i]);renderQuestion()}
 function resultPage(){let s=session;let group={};s.results.forEach(x=>{let id=byId[x.id].mod;group[id]??={c:0,t:0};group[id].t++;group[id].c+=Number(x.good)});setView('',`<div class="session"><section class="panel results"><div class="eyebrow" style="color:var(--green)">Training abgeschlossen</div><h1>Gut gearbeitet!</h1><div class="result-number">${s.score}<span style="font-size:30px;color:var(--muted)"> / ${s.items.length}</span></div><p>Aufgaben richtig gelöst · ${s.results.filter(r=>r.hint).length} mit Tipp bearbeitet</p><p class="notice">Auch wenn nicht alles richtig war: Du weißt jetzt, was du weiter üben kannst.</p><div style="text-align:left;margin:18px 0">${Object.entries(group).map(([id,x])=>`<div class="skillrow"><div class="top"><b>${modBy[id].name}</b><small>${x.c}/${x.t}</small></div><div class="progress"><div style="width:${percent(x.c,x.t)}%"></div></div></div>`).join('')}</div><div class="controls"><button class="btn secondary" id="againWrong" ${s.results.every(r=>r.good)?'disabled':''}>Fehler direkt wiederholen</button><button class="btn" id="finish">Zur Übersicht</button></div></section></div>`);on('finish',home);on('againWrong',()=>start(s.results.filter(r=>!r.good).map(r=>byId[r.id]),'Fehler noch einmal üben'))}
 function reviewPage(){session=null;let d=due();let pending=Object.entries(data.records).filter(([id,r])=>byId[id]&&r.due!=null).sort((a,b)=>a[1].due-b[1].due);setView('review',`<div class="page-title"><div class="eyebrow" style="color:var(--green)">Wiederholung</div><h1>Was du noch festigen kannst</h1><p>Fehler und Aufgaben mit Tipps kommen nach einem Tag zurück. Danach folgen weitere Wiederholungen nach drei und sieben Tagen.</p></div><div class="split"><section class="panel"><h2>${d.length} Aufgaben sind heute dran</h2><p class="notice">Du kannst auch vor dem geplanten Termin üben.</p><button class="btn full" id="dueStart" ${!d.length?'disabled':''}>Fällige Aufgaben üben</button><button class="btn secondary full" style="margin-top:10px" id="allReview" ${!pending.length?'disabled':''}>Alle vorgemerkten Aufgaben üben</button></section><section class="panel"><h3>Deine Merkliste</h3>${!pending.length?'<p class="empty">Noch keine Aufgaben vorgemerkt. Starte ein Training!</p>':`<div class="errorlist">${pending.map(([id,r])=>`<div class="listrow"><div><b>${esc(byId[id].skill)}</b><small>${esc(modBy[byId[id].mod].name)}</small></div><span class="right">${r.due<=Date.now()?'Heute fällig':new Date(r.due).toLocaleDateString('de-DE',{day:'numeric',month:'short'})}</span></div>`).join('')}</div>`}</section></div>`);on('dueStart',()=>start(pick(d,Math.min(15,d.length),new Set(),true),'Wiederholung'));on('allReview',()=>start(pick(pending.map(([id])=>byId[id]),Math.min(15,pending.length),new Set(),true),'Wiederholung'))}
-function statsPage(){session=null;let weak=Object.entries(data.skills).sort((a,b)=>a[1].correct/a[1].tries-b[1].correct/b[1].tries);setView('stats',`<div class="page-title"><div class="eyebrow" style="color:var(--green)">Lernjournal</div><h1>Dein Fortschritt</h1><p>Die Zahlen beschreiben nur die bisherigen Übungen, nicht deine allgemeine Sprachkompetenz.</p></div>${timePanel()}<div class="metrics"><div class="metric"><div><div class="num">${total()}</div><small>Antwortversuche</small></div></div><div class="metric"><div><div class="num">${total()?percent(correct(),total())+' %':'–'}</div><small>Richtige Antworten</small></div></div><div class="metric"><div><div class="num">${data.sessions.length}</div><small>Trainings</small></div></div></div><div class="split"><section class="panel"><h2>Nach Lernbaustein</h2>${MODULES.map(m=>{let[c,t]=rateMod(m.id);return `<div class="skillrow"><div class="top"><b>${m.name}</b><small>${t?`${c}/${t} · ${percent(c,t)} %`:'Noch nicht geübt'}</small></div><div class="progress"><div style="width:${percent(c,t)}%"></div></div></div>`}).join('')}</section><section class="panel"><h2>Einzelne Lernziele</h2><p class="notice">Die Quote kann bei wenigen Versuchen stark schwanken.</p>${weak.length?`<div class="errorlist">${weak.map(([k,r])=>{let [id,sk]=k.split('|');return `<div class="skillrow"><div class="top"><b>${esc(sk)}</b><small>${r.correct}/${r.tries}</small></div><small>${esc(modBy[id]?.name||id)}</small><div class="progress"><div style="width:${percent(r.correct,r.tries)}%"></div></div></div>`}).join('')}</div>`:'<p class="empty">Hier erscheinen deine Lernziele nach dem ersten Training.</p>'}</section></div><div class="bottom-grid"><section class="panel"><h3>Letzte Trainings</h3>${data.sessions.length?data.sessions.slice(-7).reverse().map(x=>`<div class="listrow"><div><b>${esc(x.title)}</b><small>${new Date(x.date).toLocaleDateString('de-DE')}</small></div><b>${x.score}/${x.total}</b></div>`).join(''):'<p>Noch kein Training abgeschlossen.</p>'}</section><section class="panel"><h3>Daten und Privatsphäre</h3><p>Alle Lernstände werden nur lokal in diesem Browser gespeichert. Sie werden nicht an einen Server übertragen. Du kannst eine Sicherung exportieren.</p><div class="controls"><button class="btn soft" id="export">Daten exportieren</button><button class="btn secondary" id="importBtn">Sicherung laden</button><input type="file" accept="application/json,.json" id="importFile" hidden><button class="btn danger" id="reset">Lernstand löschen</button></div></section></div>`);on('export',()=>{const blob=new Blob([JSON.stringify({version:1,data},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);let a=document.createElement('a');a.href=url;a.download='deutschwerkstatt-lernstand.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)});on('importBtn',()=>document.getElementById('importFile').click());document.getElementById('importFile').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;let obj=JSON.parse(await f.text());if(obj.version!==1||!obj.data||typeof obj.data.records!=='object'||!obj.data.records||!Array.isArray(obj.data.sessions)||typeof obj.data.skills!=='object'||!obj.data.skills)throw Error();if(!confirm('Den aktuellen Lernstand durch die Sicherung ersetzen?'))return;let d=empty();for(const [id,r] of Object.entries(obj.data.records)){if(byId[id]&&r&&Number.isFinite(r.tries)&&r.tries>=0&&Number.isFinite(r.correct)&&r.correct>=0&&r.correct<=r.tries){d.records[id]={tries:r.tries,correct:r.correct,stage:Math.max(0,Number(r.stage)||0),due:Number.isFinite(r.due)?r.due:null,last:Number(r.last)||0,lastGood:!!r.lastGood,lastAnswer:String(r.lastAnswer||'')};let k=skey(byId[id]);let sk=d.skills[k]||{tries:0,correct:0};sk.tries+=r.tries;sk.correct+=r.correct;d.skills[k]=sk}}d.sessions=obj.data.sessions.filter(s=>s&&typeof s.title==='string'&&Number.isFinite(s.date)&&Number.isFinite(s.score)&&Number.isFinite(s.total));d.draft=typeof obj.data.draft==='string'?obj.data.draft:'';d.checks=Array.isArray(obj.data.checks)?obj.data.checks.filter(Number.isInteger):[];for(const [id,v] of Object.entries(obj.data.seen||{}))if(byId[id]&&Number.isFinite(v)&&v>0)d.seen[id]=v;for(const [k,v] of Object.entries(obj.data.dailyTime||{}))if(/^\d{4}-\d{2}-\d{2}$/.test(k)&&Number.isFinite(v)&&v>=0&&v<=90000000)d.dailyTime[k]=v;lastTick=lastActivity=Date.now();data=d;save();statsPage()}catch(err){alert('Diese Datei ist keine gültige Sicherung.')}};on('reset',()=>{if(confirm('Alle gespeicherten Übungen, Fortschritte und Texte wirklich löschen?')){lastTick=lastActivity=Date.now();data=empty();save();statsPage()}})}
+function statsPage(){session=null;let weak=Object.entries(data.skills).sort((a,b)=>a[1].correct/a[1].tries-b[1].correct/b[1].tries);setView('stats',`<div class="page-title"><div class="eyebrow" style="color:var(--green)">Lernjournal</div><h1>Dein Fortschritt</h1><p>Die Zahlen beschreiben nur die bisherigen Übungen, nicht deine allgemeine Sprachkompetenz.</p></div>${timePanel()}<div class="metrics"><div class="metric"><div><div class="num">${total()}</div><small>Antwortversuche</small></div></div><div class="metric"><div><div class="num">${total()?percent(correct(),total())+' %':'–'}</div><small>Richtige Antworten</small></div></div><div class="metric"><div><div class="num">${data.sessions.length}</div><small>Trainings</small></div></div></div><div class="split"><section class="panel"><h2>Nach Lernbaustein</h2>${MODULES.map(m=>{let[c,t]=rateMod(m.id);return `<div class="skillrow"><div class="top"><b>${m.name}</b><small>${t?`${c}/${t} · ${percent(c,t)} %`:'Noch nicht geübt'}</small></div><div class="progress"><div style="width:${percent(c,t)}%"></div></div></div>`}).join('')}</section><section class="panel"><h2>Einzelne Lernziele</h2><p class="notice">Die Quote kann bei wenigen Versuchen stark schwanken.</p>${weak.length?`<div class="errorlist">${weak.map(([k,r])=>{let [id,sk]=k.split('|');return `<div class="skillrow"><div class="top"><b>${esc(sk)}</b><small>${r.correct}/${r.tries}</small></div><small>${esc(modBy[id]?.name||id)}</small><div class="progress"><div style="width:${percent(r.correct,r.tries)}%"></div></div></div>`}).join('')}</div>`:'<p class="empty">Hier erscheinen deine Lernziele nach dem ersten Training.</p>'}</section></div><div class="bottom-grid"><section class="panel"><h3>Letzte Trainings</h3>${data.sessions.length?data.sessions.slice(-7).reverse().map(x=>`<div class="listrow"><div><b>${esc(x.title)}</b><small>${new Date(x.date).toLocaleDateString('de-DE')}</small></div><b>${x.score}/${x.total}</b></div>`).join(''):'<p>Noch kein Training abgeschlossen.</p>'}</section><section class="panel"><h3>Daten und Privatsphäre</h3><p>Alle Lernstände werden nur lokal in diesem Browser gespeichert. Sie werden nicht an einen Server übertragen. Du kannst eine Sicherung exportieren.</p><div class="controls"><button class="btn soft" id="export">Daten exportieren</button><button class="btn secondary" id="importBtn">Sicherung laden</button><input type="file" accept="application/json,.json" id="importFile" hidden><button class="btn danger" id="reset">Lernstand löschen</button></div></section></div>`);on('export',()=>{const blob=new Blob([JSON.stringify({version:1,data},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);let a=document.createElement('a');a.href=url;a.download='deutschwerkstatt-lernstand.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)});on('importBtn',()=>document.getElementById('importFile').click());document.getElementById('importFile').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;let obj=JSON.parse(await f.text());if(obj.version!==1||!obj.data||typeof obj.data.records!=='object'||!obj.data.records||!Array.isArray(obj.data.sessions)||typeof obj.data.skills!=='object'||!obj.data.skills)throw Error();if(!confirm('Den aktuellen Lernstand durch die Sicherung ersetzen?'))return;let d=empty();for(const [id,r] of Object.entries(obj.data.records)){if(byId[id]&&r&&Number.isFinite(r.tries)&&r.tries>=0&&Number.isFinite(r.correct)&&r.correct>=0&&r.correct<=r.tries){d.records[id]={tries:r.tries,correct:r.correct,stage:Math.max(0,Number(r.stage)||0),due:Number.isFinite(r.due)?r.due:null,last:Number(r.last)||0,lastGood:!!r.lastGood,lastAnswer:String(r.lastAnswer||'')};let k=skey(byId[id]);let sk=d.skills[k]||{tries:0,correct:0};sk.tries+=r.tries;sk.correct+=r.correct;d.skills[k]=sk}}d.sessions=obj.data.sessions.filter(s=>s&&typeof s.title==='string'&&Number.isFinite(s.date)&&Number.isFinite(s.score)&&Number.isFinite(s.total));d.draft=typeof obj.data.draft==='string'?obj.data.draft:'';d.writingTopic=Number.isInteger(obj.data.writingTopic)&&writeTopics[obj.data.writingTopic]?obj.data.writingTopic:0;d.checks=Array.isArray(obj.data.checks)?obj.data.checks.filter(Number.isInteger):[];for(const [id,v] of Object.entries(obj.data.seen||{}))if(byId[id]&&Number.isFinite(v)&&v>0)d.seen[id]=v;for(const [k,v] of Object.entries(obj.data.dailyTime||{}))if(/^\d{4}-\d{2}-\d{2}$/.test(k)&&Number.isFinite(v)&&v>=0&&v<=90000000)d.dailyTime[k]=v;lastTick=lastActivity=Date.now();data=d;save();statsPage()}catch(err){alert('Diese Datei ist keine gültige Sicherung.')}};on('reset',()=>{if(confirm('Alle gespeicherten Übungen, Fortschritte und Texte wirklich löschen?')){lastTick=lastActivity=Date.now();data=empty();save();statsPage()}})}
 const checks=['Ich habe die Nomen mit ihren Artikeln überprüft.','Ich habe den Dativ nach mit, zu, von, aus, bei, nach und seit überprüft.','Ich habe die Verben und ihre Objekte überprüft (z. B. folgen + Dativ).','Die Pronomen passen zu den Personen und Dingen.','Satzanfänge, Nomen und nominalisierte Verben sind großgeschrieben.','Ich habe Haupt- und Nebensätze durch Kommas getrennt.'];
-function writePage(){session=null;setView('write',`<div class="page-title"><div class="eyebrow" style="color:var(--green)">Schreibwerkstatt</div><h1>Wende die Regeln an.</h1><p>Schreibe einen kleinen Text und kontrolliere ihn selbst. Es gibt hier keine automatische Bewertung freier Texte.</p></div><div class="split"><section class="panel"><h2>Dein Text</h2><p class="notice">Schreibe 5–8 Sätze über eine spannende Geschichte oder Ballade. Verwende mindestens drei Dativpräpositionen, „folgen“ oder „helfen“ und einen Nebensatz mit „weil“ oder „wenn“.</p><label class="sr" for="draft">Dein Text</label><textarea class="writebox" id="draft" placeholder="In der Geschichte geht es um …">${esc(data.draft)}</textarea><div class="setting"><span class="small-text" id="wordcount"></span><button class="btn secondary" id="readDraft">▷ Vorlesen</button></div><p class="notice">Dein Text wird beim Schreiben lokal gespeichert.</p><button class="btn secondary" id="clearDraft">Neuen Text beginnen</button></section><section class="panel"><h2>Meine Checkliste</h2><p class="notice">Lies deinen Text noch einmal langsam und hake die Punkte ab.</p>${checks.map((c,i)=>`<label class="checkitem"><input type="checkbox" data-check="${i}" ${data.checks.includes(i)?'checked':''}><span>${c}</span></label>`).join('')}<div class="progress" style="margin-top:18px"><div id="writeProgress" style="width:${100*data.checks.length/checks.length}%"></div></div><p class="notice" id="checkCount">${data.checks.length} von ${checks.length} Punkten überprüft</p><button class="btn soft" id="detective">Fehlerdetektiv üben →</button></section></div>`);const ta=document.getElementById('draft');const wc=()=>document.getElementById('wordcount').textContent=(ta.value.trim()?ta.value.trim().split(/\s+/).length:0)+' Wörter';wc();ta.oninput=()=>{data.draft=ta.value;if(data.checks.length){data.checks=[];document.querySelectorAll('[data-check]').forEach(x=>x.checked=false);document.getElementById('writeProgress').style.width='0%';document.getElementById('checkCount').textContent='0 von '+checks.length+' Punkten überprüft'}save();wc()};document.querySelectorAll('[data-check]').forEach(b=>b.onchange=()=>{data.checks=[...document.querySelectorAll('[data-check]:checked')].map(e=>+e.dataset.check);save();document.getElementById('writeProgress').style.width=100*data.checks.length/checks.length+'%';document.getElementById('checkCount').textContent=data.checks.length+' von '+checks.length+' Punkten überprüft'});on('readDraft',()=>{if(ta.value.trim())speak(ta.value)});on('clearDraft',()=>{if(confirm('Den aktuellen Text und die Checkliste löschen?')){data.draft='';data.checks=[];save();writePage()}});on('detective',()=>modulePage('text'))}
+// Schreibwerkstatt: local, deliberately focused error detector.
+// Unknown words and unhandled sentence structures are not automatically treated as errors.
+const writeCategories={spelling:{label:'Rechtschreibung',color:'red'},grammar:{label:'Grammatik',color:'blue'},punctuation:{label:'Zeichensetzung',color:'gold'},style:{label:'Schreibstil',color:'violet'}};
+const writingGoal={min:80,max:120};
+const writeTopics=[
+ {title:'Eine Geschichte oder Ballade',task:'Erzähle, was geschieht, wie sich die Hauptfigur fühlt und warum dich die Geschichte interessiert.'},
+ {title:'Ein besonderes Erlebnis',task:'Beschreibe einen Ausflug, einen Schultag oder ein Erlebnis, das dir in Erinnerung geblieben ist. Was ist passiert und wie ging es aus?'},
+ {title:'Eine erfundene Geschichte',task:'Erfinde eine kurze Geschichte: Eine Person findet einen geheimnisvollen Gegenstand. Was macht sie damit und was passiert danach?'},
+ {title:'Meine Meinung',task:'Sollten Schülerinnen und Schüler selbst entscheiden, wie sie in der Schule lernen? Begründe deine Meinung mit zwei Beispielen.'}
+];
+const wordCountOf=s=>(String(s).match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu)||[]).length;
+const capWord=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const sameCase=(replacement,original)=>original===original.toUpperCase()?replacement.toUpperCase():/^[A-ZÄÖÜ]/.test(original)?capWord(replacement):replacement;
+const commonMisspellings={
+ "nähmlich":"nämlich","nemlich":"nämlich","nämich":"nämlich","giebt":"gibt","gibts":"gibt's","warscheinlich":"wahrscheinlich","wahrscheindlich":"wahrscheinlich","warscheinlig":"wahrscheinlich",
+ "vieleicht":"vielleicht","vileicht":"vielleicht","villeicht":"vielleicht","viellicht":"vielleicht","villecht":"vielleicht","bischen":"bisschen","bissien":"bisschen","bisshen":"bisschen",
+ "entgültig":"endgültig","endgüldig":"endgültig","interesant":"interessant","intressant":"interessant","interresant":"interessant","interesiert":"interessiert","interressiert":"interessiert",
+ "interese":"interesse","intresse":"interesse","agressiv":"aggressiv","agression":"aggression","addresse":"adresse","adrese":"adresse","rythmus":"rhythmus","rythmisch":"rhythmisch",
+ "standart":"standard","paralell":"parallel","paralel":"parallel","orginal":"original","orginell":"originell","program":"programm","proffessor":"professor","profesor":"professor",
+ "kommplett":"komplett","komplet":"komplett","komentar":"kommentar","komentare":"kommentare","diskusion":"diskussion","disskussion":"diskussion","situazion":"situation",
+ "pazient":"patient","konzentrazion":"konzentration","konsentrieren":"konzentrieren","konte":"konnte","konten":"konnten","komen":"kommen","gekommenen":"gekommenen","kamme":"kam",
+ "geloffen":"gelaufen","gelauffen":"gelaufen","gegeangen":"gegangen","gegagen":"gegangen","wuste":"wusste","wusten":"wussten","wuste":"wusste","wüste":"wüste",
+ "weisst":"weißt","weiss":"weiß","weissen":"weißen","weissheit":"weisheit","gewiß":"gewiss","muß":"muss","mußt":"musst","müßen":"müssen","muste":"musste","musten":"mussten",
+ "paßt":"passt","paßten":"passten","past":"passt","häßtlich":"hässlich","häßlich":"hässlich","freuntlich":"freundlich","freundlig":"freundlich","färt":"fährt",
+ "farad":"fahrrad","fahrrat":"fahrrad","fahhrad":"fahrrad","fahrad":"fahrrad","farrad":"fahrrad","fersehen":"fernsehen","wars":"war's",
+ "fatre":"vater","muder":"mutter","geschishte":"geschichte","geschiche":"geschichte","geschihte":"geschichte","geschickte":"geschickte",
+ "geshen":"gesehen","gesehn":"gesehen","gesehhen":"gesehen","geschriben":"geschrieben","geschrebt":"geschrieben","geschribben":"geschrieben",
+ "geholffen":"geholfen","gehelft":"geholfen","gerent":"gerannt","geranntet":"gerannt","ferloren":"verloren","vergesen":"vergessen","fergessen":"vergessen",
+ "ferstehen":"verstehen","verstehn":"verstehen","ferstand":"verstand","ferstanden":"verstanden","fersuchen":"versuchen","verzuchen":"versuchen","ferwandeln":"verwandeln",
+ "schpielen":"spielen","spillen":"spielen","shule":"schule","schuhle":"schule","shüler":"schüler","leererin":"lehrerin","leherin":"lehrerin","leher":"lehrer",
+ "frölich":"fröhlich","traurigk":"traurig","plözlich":"plötzlich","plötslich":"plötzlich","plötzlichh":"plötzlich","schreklich":"schrecklich","erschroken":"erschrocken","erschrokenen":"erschrockenen",
+ "schwirig":"schwierig","schwirieg":"schwierig","wier":"wir","wihr":"wir","ihmer":"immer","imer":"immer","immmer":"immer","viell":"viel","fielleich":"vielleicht",
+ "lezte":"letzte","lezten":"letzten","lezter":"letzter","lezzte":"letzte","leztes":"letztes","danachh":"danach","auserdem":"außerdem","ausserdem":"außerdem",
+ "zuück":"zurück","zurük":"zurück","zurüch":"zurück","zusamen":"zusammen","zusamenn":"zusammen","zusammmen":"zusammen","gleih":"gleich","gleichg":"gleich",
+ "schlieslich":"schließlich","schliesslich":"schließlich","schlißlich":"schließlich","heutee":"heute","gester":"gestern","gesten":"gestern","morgenn":"morgen","morgenh":"morgen",
+ "einzieg":"einzig","einzich":"einzig","einziege":"einzige","frohlich":"fröhlich","natürlig":"natürlich","naturlich":"natürlich","tazächlich":"tatsächlich","tatsächlig":"tatsächlich",
+ "abenteur":"abenteuer","abentäuer":"abenteuer","balladde":"ballade","balladhe":"ballade","erzehlung":"erzählung","erzälung":"erzählung","erzehlen":"erzählen","erzälen":"erzählen",
+ "erkleren":"erklären","erklaren":"erklären","zuschauerer":"zuschauer","eigendlich":"eigentlich","eigentlisch":"eigentlich","wiederspruch":"widerspruch",
+ "wiedersprechen":"widersprechen","wiederholen":"wiederholen","wiederhohlen":"wiederholen","widerhohlen":"wiederholen","aufwidersehen":"aufwiedersehen",
+ "spaziren":"spazieren","spazierengeen":"spazierengehen","gefehlt":"gefehlt","fieleicht":"vielleicht","ein bischen":"ein bisschen","teater":"theater","tater":"täter",
+ "ausflug":"ausflug","früstük":"frühstück","früstuck":"frühstück","frühstük":"frühstück","frühstuck":"frühstück","früstü ck":"frühstück","fergass":"vergaß","vergaß":"vergaß"
+};
+// A small inflected vocabulary for the article/case tasks. Multiple analyses are retained
+// (e.g. Mädchen can be singular or plural); a match with any valid analysis is accepted.
+const additionalSpelling={gelessen:'gelesen',gelesenn:'gelesen',gelessenem:'gelesenem',gegangen:'gegangen',geschriben:'geschrieben',gesprochenen:'gesprochenen',gesproche:'gesprochen',geesst:'gegessen',geessen:'gegessen',getrunkken:'getrunken',geschlafen:'geschlafen',geslaffen:'geschlafen',geweßen:'gewesen',gewessen:'gewesen',gespiel:'gespielt',gespield:'gespielt',gestelt:'gestellt',gelernd:'gelernt',gelernt:'gelernt',gehörd:'gehört',gesagd:'gesagt',gesagt:'gesagt',gelehrnt:'gelernt',gefragt:'gefragt',gefragd:'gefragt',gesuchd:'gesucht',gefunded:'gefunden',gefundenn:'gefunden',gethört:'gehört',geholfen:'geholfen',geholfenem:'geholfenem',geholffen:'geholfen',bekomen:'bekommen',beschriben:'beschrieben',blieb:'blieb',blib:'blieb',sahen:'sahen',sahte:'sagte',hatte:'hatte',hate:'hatte',haten:'hatten',hatten:'hatten',must:'musst',kan:'kann',kanst:'kannst',komt:'kommt',sagst:'sagst',sehn:'sehen',siht:'sieht',siet:'sieht',schpielt:'spielt',richtigg:'richtig',falschh:'falsch',ferkehrt:'verkehrt',fielleicht:'vielleicht',iehr:'ihr',ire:'ihre',euh:'euch',auhc:'auch',udn:'und',dnaan:'danach',unnd:'und',nciht:'nicht',nich:'nicht',niht:'nicht',nichs:'nichts',hinauß:'hinaus',drausen:'draußen',draussen:'draußen',grösser:'größer',gross:'groß',grösste:'größte',heissen:'heißen',heisst:'heißt',heisen:'heißen',schliessen:'schließen',schliest:'schließt',wiessen:'wissen',wiesen:'wiesen',ereignis:'ereignis',ereigniss:'ereignis',ereignisse:'ereignisse',ergebniss:'ergebnis',ergebnise:'ergebnisse',geheimniss:'geheimnis',aufgabend:'aufgaben',ück:'ück',rucksak:'rucksack',rucksac:'rucksack',brod:'brot',müze:'mütze',spetziel:'speziell',neugirig:'neugierig',ungefer:'ungefähr',ungefär:'ungefähr',ungefair:'ungefähr',ungefehr:'ungefähr',wollten:'wollten',wolten:'wollten',wolte:'wollte',hatte:'hatte',vile:'viele',felte:'fehlte',felig:'völlig',schnel:'schnell',schnelste:'schnellste',schöön:'schön',häppy:'happy',endtecke:'entdecke',endteckt:'entdeckt',entdeken:'entdecken',erinnern:'erinnern',erinern:'erinnern',erinerung:'erinnerung',erinerungen:'erinnerungen'};
+const typoAdjectives={'schwirig':'schwierig','schwirieg':'schwierig','interesant':'interessant','intressant':'interessant','interresant':'interessant','freundlig':'freundlich','freuntlich':'freundlich','plözlich':'plötzlich','plötslich':'plötzlich','frölich':'fröhlich','frohlich':'fröhlich','natürlig':'natürlich','naturlich':'natürlich','warscheinlich':'wahrscheinlich','wahrscheindlich':'wahrscheinlich','schreklich':'schrecklich','neugirig':'neugierig','häßlich':'hässlich','häßtlich':'hässlich','agressiv':'aggressiv','schnel':'schnell','gefärlich':'gefährlich','gefährlig':'gefährlich','grösser':'größer'};
+function suggestedSpelling(w){const low=w.toLowerCase();let direct=additionalSpelling[low]||commonMisspellings[low];if(direct&&direct!==low&&low!=='past')return direct;
+ for(const [a,b] of Object.entries(typoAdjectives)){for(const end of ['e','en','er','es','em'])if(low===a+end)return b+end}
+ return null
+}
+const writingNouns=[
+ ['m','Hund','Hunde'],['f','Katze','Katzen'],['n','Tier','Tiere'],['m','Freund','Freunde'],['f','Freundin','Freundinnen'],['m','Lehrer','Lehrer'],['f','Lehrerin','Lehrerinnen'],
+ ['n','Mädchen','Mädchen'],['m','Junge','Jungen','Jungen'],['n','Kind','Kinder'],['f','Mutter','Mütter'],['m','Vater','Väter'],['f','Schwester','Schwestern'],['m','Bruder','Brüder'],
+ ['m','Opa','Opas'],['f','Oma','Omas'],['m','Onkel','Onkel'],['f','Tante','Tanten'],['m','Nachbar','Nachbarn','Nachbarn'],['f','Nachbarin','Nachbarinnen'],
+ ['m','Mensch','Menschen','Menschen'],['m','Schüler','Schüler'],['f','Schülerin','Schülerinnen'],['m','Mitschüler','Mitschüler'],['f','Mitschülerin','Mitschülerinnen'],['m','Held','Helden','Helden'],['f','Heldin','Heldinnen'],['m','Jäger','Jäger'],['f','Gazelle','Gazellen'],['m','Polizist','Polizisten','Polizisten'],
+ ['m','Schlüssel','Schlüssel'],['m','Tisch','Tische'],['m','Stuhl','Stühle'],['n','Sofa','Sofas'],['n','Kissen','Kissen'],['f','Decke','Decken'],['m','Sessel','Sessel'],['f','Kiste','Kisten'],['m','Korb','Körbe'],['m','Raum','Räume'],['m','Flur','Flure'],['f','Garage','Garagen'],['m','Eingang','Eingänge'],['n','Klassenzimmer','Klassenzimmer'],['f','Werkstatt','Werkstätten'],['n','Ufer','Ufer'],['m','Schrank','Schränke'],['n','Haus','Häuser'],['n','Zimmer','Zimmer'],['n','Bett','Betten'],['n','Fenster','Fenster'],['f','Tür','Türen'],['f','Wand','Wände'],
+ ['n','Buch','Bücher'],['n','Heft','Hefte'],['m','Stift','Stifte'],['m','Bleistift','Bleistifte'],['f','Tasche','Taschen'],['m','Rucksack','Rucksäcke'],['f','Schule','Schulen'],['f','Klasse','Klassen'],['m','Unterricht',''],['f','Pause','Pausen'],['f','Hausaufgabe','Hausaufgaben'],['f','Aufgabe','Aufgaben'],['f','Prüfung','Prüfungen'],['f','Frage','Fragen'],['f','Antwort','Antworten'],
+ ['m','Text','Texte'],['f','Geschichte','Geschichten'],['f','Ballade','Balladen'],['n','Gedicht','Gedichte'],['f','Strophe','Strophen'],['m','Vers','Verse'],['f','Figur','Figuren'],['m','Erzähler','Erzähler'],['f','Erzählerin','Erzählerinnen'],['m','Autor','Autoren'],['f','Autorin','Autorinnen'],['f','Handlung','Handlungen'],['f','Spannung','Spannungen'],['m','Anfang','Anfänge'],['n','Ende','Enden'],['n','Gefühl','Gefühle'],['f','Angst','Ängste'],['f','Freude','Freuden'],['f','Idee','Ideen'],['f','Meinung','Meinungen'],['n','Beispiel','Beispiele'],['n','Erlebnis','Erlebnisse'],['n','Abenteuer','Abenteuer'],['m','Gegenstand','Gegenstände'],
+ ['m','Bus','Busse'],['m','Zug','Züge'],['n','Auto','Autos'],['n','Fahrrad','Fahrräder'],['m','Bahnhof','Bahnhöfe'],['f','Straße','Straßen'],['m','Weg','Wege'],['f','Brücke','Brücken'],['f','Stadt','Städte'],['n','Dorf','Dörfer'],['m','Park','Parks'],['m','Garten','Gärten'],['m','Spielplatz','Spielplätze'],['m','Wald','Wälder'],['m','Baum','Bäume'],['f','Blume','Blumen'],['m','See','Seen'],['f','Insel','Inseln'],['n','Meer','Meere'],['m','Fluss','Flüsse'],['m','Berg','Berge'],
+ ['m','Ausflug','Ausflüge'],['f','Reise','Reisen'],['m','Tag','Tage'],['f','Nacht','Nächte'],['m','Morgen','Morgen'],['m','Abend','Abende'],['f','Woche','Wochen'],['m','Monat','Monate'],['n','Jahr','Jahre'],['f','Zeit','Zeiten'],['n','Wetter',''],['f','Sonne','Sonnen'],['m','Regen',''],['m','Wind','Winde'],['m','Schnee',''],['n','Licht','Lichter'],
+ ['f','Familie','Familien'],['m','Gast','Gäste'],['p','Eltern',''],['p','Großeltern',''],['p','Ferien',''],['p','Leute',''],['p','Geschwister',''],['m','Verein','Vereine'],['f','Mannschaft','Mannschaften'],['m','Sport',''],['n','Spiel','Spiele'],['m','Ball','Bälle'],['n','Geschenk','Geschenke'],['n','Essen',''],['n','Frühstück',''],['n','Mittagessen',''],['n','Abendessen',''],['n','Wasser',''],['n','Brot','Brote'],['m','Apfel','Äpfel'],['f','Banane','Bananen'],['m','Kuchen','Kuchen'],['m','Teller','Teller'],['n','Glas','Gläser'],['f','Flasche','Flaschen'],['f','Küche','Küchen'],['n','Bad','Bäder'],
+ ['f','Jacke','Jacken'],['f','Mütze','Mützen'],['m','Schuh','Schuhe'],['f','Hose','Hosen'],['n','Kleid','Kleider'],['m','Hut','Hüte'],['m','Schal','Schals'],['n','Handy','Handys'],['m','Computer','Computer'],['n','Bild','Bilder'],['n','Foto','Fotos'],['m','Film','Filme'],['n','Kino','Kinos'],['n','Theater','Theater'],['n','Museum','Museen'],['f','Bibliothek','Bibliotheken'],['f','Musik',''],['n','Konzert','Konzerte'],
+ ['m','Fehler','Fehler'],['n','Wort','Wörter'],['m','Satz','Sätze'],['f','Sprache','Sprachen'],['m','Artikel','Artikel'],['f','Regel','Regeln'],['f','Grammatik',''],['f','Rechtschreibung',''],['f','Schreibweise',''],['n','Lernen',''],['n','Lesen',''],['n','Schreiben',''],['n','Spielen',''],['n','Fahren',''],['n','Laufen',''],['n','Jagen',''],['n','Malen',''],['n','Zeichnen',''],['n','Üben',''],['n','Singen',''],['n','Schwimmen',''],
+ ['f','Hilfe','Hilfen'],['n','Problem','Probleme'],['f','Lösung','Lösungen'],['n','Ziel','Ziele'],['m','Grund','Gründe'],['n','Team','Teams'],['f','Gruppe','Gruppen'],['m','Kopf','Köpfe'],['f','Hand','Hände'],['n','Auge','Augen'],['n','Ohr','Ohren'],['n','Bein','Beine'],['m','Fuß','Füße'],['f','Nase','Nasen'],['m','Mund','Münder'],
+ ['m','Mann','Männer'],['f','Frau','Frauen'],['m','Arzt','Ärzte'],['f','Ärztin','Ärztinnen'],['m','Besucher','Besucher'],['f','Besucherin','Besucherinnen'],['m','Trainer','Trainer'],['f','Trainerin','Trainerinnen'],['m','Chef','Chefs'],['f','Chefin','Chefinnen'],
+ ['m','Elefant','Elefanten','Elefanten'],['m','Bär','Bären','Bären'],['m','Vogel','Vögel'],['n','Pferd','Pferde'],['m','Hase','Hasen','Hasen'],['m','Fisch','Fische'],['f','Maus','Mäuse'],['f','Kuh','Kühe'],['f','Ente','Enten'],['m','Fuchs','Füchse'],['m','Wolf','Wölfe'],['m','Name','Namen','Namen'],
+ ['f','Nachricht','Nachrichten'],['m','Brief','Briefe'],['n','Papier','Papiere'],['m','Ordner','Ordner'],['n','Lineal','Lineale'],['f','Schublade','Schubladen'],['n','Regal','Regale'],['f','Bank','Bänke'],['f','Haltestelle','Haltestellen'],['n','Gebäude','Gebäude'],['f','Turnhalle','Turnhallen'],['f','Sporthalle','Sporthallen'],['n','Schloss','Schlösser'],['n','Tor','Tore'],['f','Karte','Karten'],['f','Richtung','Richtungen'],['m','Platz','Plätze'],['m','Boden','Böden'],['n','Dach','Dächer'],
+ ['m','Traum','Träume'],['n','Glück',''],['f','Gefahr','Gefahren'],['n','Geheimnis','Geheimnisse'],['n','Ergebnis','Ergebnisse'],['n','Ereignis','Ereignisse'],['f','Erinnerung','Erinnerungen'],['f','Überraschung','Überraschungen'],['n','Lagerfeuer','Lagerfeuer'],['f','Hütte','Hütten'],['f','Welt','Welten'],['n','Land','Länder']
+];
+const spNouns=new Map();
+const nomForms={m:'der',f:'die',n:'das',p:'die'},accForms={m:'den',f:'die',n:'das',p:'die'},datForms={m:'dem',f:'der',n:'dem',p:'den'};
+const dativePlural=s=>/[ns]$/i.test(s)?s:s+'n';
+function addNounForm(form,info){if(!form)return;const k=form.toLowerCase(),a=spNouns.get(k)||[];if(!a.some(x=>x.g===info.g&&x.nom===info.nom&&x.dat===info.dat&&x.acc===info.acc))a.push(info);spNouns.set(k,a)}
+for(const [g,s,p,weak] of writingNouns){
+ if(g==='p'){const inf={g,nom:s,acc:s,dat:dativePlural(s)};for(const f of [inf.nom,inf.dat])addNounForm(f,inf);continue}
+ // Some words (e.g. See) have more than one lexical gender. Do not assign a case when ambiguous.
+ const inf={g,nom:s,acc:weak||s,dat:weak||s};for(const f of [s,inf.acc,inf.dat])addNounForm(f,inf);
+ if(p){const infP={g:'p',nom:p,acc:p,dat:dativePlural(p)};for(const f of [p,infP.dat])addNounForm(f,infP)}
+}
+const commonAdjectives=['klein','groß','alt','jung','neu','gut','schön','schlecht','spannend','lang','kurz','wichtig','schwierig','freundlich','schnell','rot','blau','grün','gelb','schwarz','weiß','laut','leis','ruhig','traurig','lustig','interessant','gefährlich','warm','kalt','hell','stark','schwach','sauber','leer','voll','wunderbar','glücklich','besonder','bekannt','fremd','nett','müd','hungrig','durstig','sportlich'];
+function adjectiveRoot(w){const low=w.toLowerCase();return commonAdjectives.find(a=>['e','en','er','es','em'].some(e=>a+e===low))||null}
+function adjEnding(g,k,art){
+ if(k==='Dativ')return 'en';
+ const def=/^(der|die|das|den|dem|des)$/i.test(art);
+ if(k==='Akkusativ')return g==='m'||g==='p'?'en':g==='n'&&!def?'es':'e';
+ return g==='p'?'en':!def&&g==='m'?'er':!def&&g==='n'?'es':'e';
+}
+const placeNouns=new Set('tisch sofa stuhl bank bett regal schrank boden dach fenster wand tür tor haus zimmer schule turnhalle sporthalle museum kino theater park wald garten spielplatz bahnhof haltestelle stadt dorf straße brücke fluss ufer meer see insel hügel berg küche bad kiste tasche rucksack teller glas topf korb gebäude hütte garage eingang raum halle flur werkstatt klassenzimmer'.split(' '));
+const articlePattern='(?:der|die|das|den|dem|des|ein(?:e[rmns]?|en)?|kein(?:e[rmns]?|en)?|(?:mein|dein|sein|ihr|unser|euer|eur)(?:e[rmns]?|en)?)';
+const datPreps=['mit','zu','von','aus','bei','nach','seit','gegenüber'];
+const accPreps=['für','durch','gegen','ohne','um'];
+function requestedArticle(original,g,k){
+ const a=original.toLowerCase();
+ if(/^(der|die|das|den|dem|des)$/.test(a))return (k==='Dativ'?datForms:k==='Akkusativ'?accForms:nomForms)[g];
+ let base=a.match(/^(kein|ein|mein|dein|sein|ihr|unser|euer|eur)/)?.[0];if(!base)return null;
+ if(base==='eur'||base==='euer')base='euer';
+ if(base==='ein'&&g==='p')return null;
+ const suffix=k==='Dativ'?({m:'em',n:'em',f:'er',p:'en'})[g]:k==='Akkusativ'?({m:'en',n:'',f:'e',p:'e'})[g]:({m:'',n:'',f:'e',p:'e'})[g];
+ return (base==='euer'&&suffix?'eur':base)+suffix;
+}
+function analyseWriting(raw){
+ const s=String(raw),out=[];const add=(start,end,type,msg,suggestion='')=>{
+  if(start<0||end<=start||end>s.length)return;
+  if(out.some(x=>x.start===start&&x.end===end&&x.type===type))return;
+  out.push({start,end,type,msg,suggestion,original:s.slice(start,end)});
+ };
+ const words=[...s.matchAll(/\p{L}+(?:[-’']\p{L}+)*/gu)];
+ const caseCheck=(art,noun,start,end,k,reason,adjective='')=>{
+   const adj=adjective?adjectiveRoot(adjective):null;if(adjective&&!adj)return;
+   // Focus on well-known nouns, not guesses about unfamiliar compound nouns.
+   const candidates=(spNouns.get(noun.toLowerCase())||[]);if(!candidates.length||noun.toLowerCase()==='see'||noun.toLowerCase()==='bank'||noun.toLowerCase()==='band')return;
+   const forms=candidates.map(c=>({article:requestedArticle(art,c.g,k),noun:k==='Dativ'?c.dat:k==='Akkusativ'?c.acc:c.nom,g:c.g})).filter(c=>c.article).map(c=>({...c,adjective:adj?adj+adjEnding(c.g,k,c.article):''}));
+   if(!forms.length||forms.some(f=>f.article===art.toLowerCase()&&f.noun.toLowerCase()===noun.toLowerCase()&&(!adj||f.adjective===adjective.toLowerCase())))return;
+   // Prefer gender/number which can explain the learner's current article or noun form.
+   const exactNoun=forms.filter(f=>f.noun.toLowerCase()===noun.toLowerCase());
+   const exactArticle=forms.filter(f=>f.article===art.toLowerCase());
+   const likely=exactArticle.length?exactArticle:exactNoun.length?exactNoun:forms;
+   const suggestions=[...new Set(likely.map(f=>sameCase(f.article,art)+' '+(adj?f.adjective+' ':'')+f.noun))];
+   add(start,end,'grammar',reason+' Prüfe den Artikel und die Form des Nomens.',suggestions.length<=3?suggestions.join(' / '):'');
+ };
+ for(const m of words){const w=m[0],low=w.toLowerCase(),replacement=suggestedSpelling(w);if(replacement&&replacement!==low&&low!=='past'){
+   const correct=spNouns.has(replacement)?capWord(replacement):sameCase(replacement,w);
+   add(m.index,m.index+w.length,'spelling','Überprüfe die Schreibweise dieses Wortes.',correct);
+ }}
+ // Capital letters at the start of sentences. Skip common abbreviations and decimal/ordinal points.
+ for(const m of s.matchAll(/(?:^|[.!?][“”»"')]*\s+)([a-zäöüß]\p{L}*)/gu)){
+   const w=m[1],idx=m.index+m[0].lastIndexOf(w),before=s.slice(0,idx);
+   if(m.index>0&&/(?:\b(?:z|b|u|a|dr|prof|bzw|usw|ca|nr|vgl|d|h|evtl|etc)\.\s*|\d+\.\s*)$/i.test(before))continue;
+   add(idx,idx+w.length,'spelling','Am Satzanfang schreibt man groß.',capWord(w));
+ }
+ // Capitalisation of familiar nouns after articles/possessives, and nominalised verbs.
+ const nounCap=new RegExp('\\b('+articlePattern+')\\s+([a-zäöüß]\\p{L}*)','giu');
+ const skipLower=new Set(['morgen','abend','essen','lesen','schreiben','spielen','fahren','laufen','jagen','malen','zeichnen','üben','singen','schwimmen','lernen','reisen','fragen','antworten','leben','wasser','regeln','bitten','handeln','gehen','warten','helfen','denken','arbeiten','sehen','wenden','halten','treffen','hören','fallen','danken','folgen','bilden','schulen','decken','schließen','öffnen','diese']);
+ for(const m of s.matchAll(nounCap)){const w=m[2];if(w!==w.toLowerCase()||!spNouns.has(w.toLowerCase()))continue;
+   if(skipLower.has(w)&&(!/^das$|^dem$|^zum$|^beim$/i.test(m[1])||/^\s+(?:ich|du|er|sie|es|wir|ihr|man)\b/i.test(s.slice(m.index+m[0].length))))continue;
+   const p=m.index+m[0].lastIndexOf(w);add(p,p+w.length,'spelling','Nomen und nominalisierte Verben schreibt man groß.',capWord(w));
+ }
+ for(const m of s.matchAll(/\b(beim|zum|vom|am|im|ins|ans|aufs|zur)\s+([a-zäöüß]\p{L}*)/gu)){
+   const w=m[2],low=w.toLowerCase();
+   if(!spNouns.has(low)||m[1]==='am'&&/^(schnellsten|besten|liebsten|meisten|schönsten)$/.test(low))continue;
+   const p=m.index+m[0].lastIndexOf(w);add(p,p+w.length,'spelling','Nach „'+m[1]+'“ steht hier ein Nomen oder ein nominalisiertes Verb.',capWord(w));
+ }
+ // Dative and accusative after clearly governing prepositions.
+ const prepExp=new RegExp('\\b('+[...datPreps,...accPreps].join('|')+')\\s+('+articlePattern+')\\s+(\\p{L}+(?:-\\p{L}+)*)','giu');
+ for(const m of s.matchAll(prepExp)){
+   const prep=m[1].toLowerCase(),art=m[2],noun=m[3],k=datPreps.includes(prep)?'Dativ':'Akkusativ';
+   const p=m.index+m[0].indexOf(art,m[1].length);caseCheck(art,noun,p,m.index+m[0].length,k,'Nach „'+prep+'“ steht der '+k+'.');
+ }
+ // Article and adjective agreement after the same prepositions.
+ const adjPrep=new RegExp('\\b('+[...datPreps,...accPreps].join('|')+')\\s+('+articlePattern+')\\s+(\\p{L}+)\\s+(\\p{L}+)','giu');
+ for(const m of s.matchAll(adjPrep)){
+   const prep=m[1].toLowerCase(),art=m[2],adj=m[3],noun=m[4],k=datPreps.includes(prep)?'Dativ':'Akkusativ';
+   if(!adjectiveRoot(adj)||!spNouns.has(noun.toLowerCase()))continue;
+   const p=m.index+m[0].indexOf(art,m[1].length);caseCheck(art,noun,p,m.index+m[0].length,k,'Nach „'+prep+'“ steht der '+k+'. Achte auch auf die Adjektivendung.',adj);
+ }
+ // Location vs direction with unambiguous placement/position verbs and familiar place nouns.
+ const locVerb='(?:liege|liegst|liegt|liegen|lag|lagen|sitze|sitzt|sitzen|saß|saßen|stehe|stehst|steht|stehen|stand|standen|hänge|hängst|hängt|hängen|hing|hingen)';
+ const goalVerb='(?:lege|legst|legt|legen|legte|legten|stelle|stellst|stellt|stellen|stellte|stellten|setze|setzt|setzen|setzte|setzten|hänge|hängst|hängt|hängen|hängte|hängten)';
+ const placePrep='(?:in|auf|an|vor|hinter|neben|unter|über|zwischen)';
+ const locExp=new RegExp('\\b('+locVerb+')\\s+('+placePrep+')\\s+('+articlePattern+')\\s+(\\p{L}+)','giu');
+ const goalExp=new RegExp('\\b('+goalVerb+')\\s+(?:mich|dich|sich|uns|euch|'+articlePattern+'\\s+\\p{L}+)\\s+('+placePrep+')\\s+('+articlePattern+')\\s+(\\p{L}+)','giu');
+ for(const [exp,k] of [[locExp,'Dativ'],[goalExp,'Akkusativ']])for(const m of s.matchAll(exp)){
+   if(!placeNouns.has(m[4].toLowerCase()))continue;
+   const matchAt=m[0].match(new RegExp('\\b'+m[3]+'\\s+'+m[4]+'$','iu'));if(!matchAt)continue;
+   caseCheck(m[3],m[4],m.index+matchAt.index,m.index+m[0].length,k,k==='Dativ'?'Hier geht es um einen Ort (Wo?): Dativ.':'Hier geht es um ein räumliches Ziel (Wohin?): Akkusativ.');
+ }
+ // Direct personal pronouns following a preposition. Avoid ambiguous possessives.
+ for(const m of s.matchAll(/\b(mit|zu|von|aus|bei|nach|seit|für|durch|gegen|ohne|um)\s+(ich|du|er|es|mich|dich|ihn|mir|dir|ihm|ihnen|sie|uns|euch)\b/giu)){
+   const d=datPreps.includes(m[1].toLowerCase()),pr=m[2].toLowerCase();
+   const map=d?{ich:'mir',du:'dir',er:'ihm',es:'ihm',mich:'mir',dich:'dir',ihn:'ihm',sie:'ihr / ihnen'}:{ich:'mich',du:'dich',er:'ihn',mir:'mich',dir:'dich',ihm:'ihn / es',ihnen:'sie'};
+   if(map[pr]){const p=m.index+m[0].lastIndexOf(m[2]);add(p,p+m[2].length,'grammar','Nach „'+m[1]+'“ steht ein Pronomen im '+(d?'Dativ':'Akkusativ')+'.',map[pr]);}
+ }
+ const dv='(?:folge|folgst|folgt|folgen|folgte|folgten|helfe|hilfst|hilft|helfen|helft|half|halfen|danke|dankst|dankt|danken|dankte|dankten|begegne|begegnet|begegnen|begegnete|gratuliert|gratuliere|gratulieren)';
+ const av='(?:frage|fragst|fragt|fragen|fragte|fragten|sehe|siehst|sieht|sehen|seht|sah|sahen|besuche|besuchst|besucht|besuchen|besuchte|besuchten|suche|suchst|sucht|suchen|suchte|suchten|treffe|triffst|trifft|treffen|traf|trafen|finde|findest|findet|finden|fand|fanden|beobachte|beobachtest|beobachtet|beobachten|beobachtete|beobachteten)';
+ const subject='(?:ich|du|er|sie|es|wir|ihr|man|(?:der|die|das)\\s+\\p{L}+)';
+ const verbCase=new RegExp('(?:^|[.!?;]\\s+)('+subject+')\\s+('+dv+'|'+av+')\\s+('+articlePattern+')\\s+(\\p{L}+)','giu');
+ for(const m of s.matchAll(verbCase)){
+   const verb=m[2].toLowerCase(),art=m[3],noun=m[4],after=s.slice(m.index+m[0].length);
+   if(/^\s+(?:zu|nach|an|aus|ab|vor|mit|auf|entgegen|hin|her)\b/i.test(after)||new RegExp('^\\s+'+articlePattern+'\\s+\\p{L}+','i').test(after))continue;
+   const k=new RegExp('^'+dv+'$','i').test(verb)?'Dativ':'Akkusativ';
+   const subj=m[1].toLowerCase(),objectForms=spNouns.get(noun.toLowerCase())||[];
+   if(k==='Akkusativ'&&/^(?:die |das |sie$|es$)/.test(subj)&&objectForms.some(f=>nomForms[f.g]===art.toLowerCase()&&f.nom.toLowerCase()===noun.toLowerCase()))continue;
+   const matchAt=m[0].match(new RegExp('\\b'+art+'\\s+'+noun+'$','iu'));if(!matchAt)continue;const p=m.index+matchAt.index;
+   caseCheck(art,noun,p,m.index+m[0].length,k,'Das Verb „'+verb+'“ verlangt hier ein Objekt im '+k+'.');
+ }
+ // Common finite verb forms following personal pronouns at the beginning of a main sentence.
+ const finiteSets=[
+   ['bin','bist','ist','sind','seid'],['habe','hast','hat','haben','habt'],['werde','wirst','wird','werden','werdet'],
+   ['gehe','gehst','geht','gehen','geht'],['komme','kommst','kommt','kommen','kommt'],['mache','machst','macht','machen','macht'],
+   ['spiele','spielst','spielt','spielen','spielt'],['sehe','siehst','sieht','sehen','seht'],['helfe','hilfst','hilft','helfen','helft'],
+   ['lese','liest','liest','lesen','lest'],['schreibe','schreibst','schreibt','schreiben','schreibt'],['sage','sagst','sagt','sagen','sagt'],
+   ['weiß','weißt','weiß','wissen','wisst'],['kann','kannst','kann','können','könnt'],['muss','musst','muss','müssen','müsst'],
+   ['will','willst','will','wollen','wollt'],['mag','magst','mag','mögen','mögt'],['darf','darfst','darf','dürfen','dürft'],
+   ['war','warst','war','waren','wart'],['hatte','hattest','hatte','hatten','hattet'],['ging','gingst','ging','gingen','gingt'],
+   ['folge','folgst','folgt','folgen','folgt'],['laufe','läufst','läuft','laufen','lauft'],['esse','isst','isst','essen','esst'],
+   ['trinke','trinkst','trinkt','trinken','trinkt'],['fahre','fährst','fährt','fahren','fahrt'],['finde','findest','findet','finden','findet']
+ ];
+ const person={ich:[0],du:[1],er:[2],es:[2],man:[2],wir:[3],ihr:[4],sie:[2,3]};
+ const finite=new Set(finiteSets.flat());
+ for(const m of s.matchAll(/(?:^|[.!?;]\s+)(ich|du|er|sie|es|wir|ihr|man)\s+(\p{L}+)\b/giu)){
+   const pr=m[1].toLowerCase(),v=m[2].toLowerCase(),row=finiteSets.find(a=>a.includes(v));if(!row)continue;
+   const expected=[...new Set(person[pr].map(i=>row[i]))];if(expected.includes(v))continue;
+   const p=m.index+m[0].lastIndexOf(m[2]);add(p,p+m[2].length,'grammar','Das Verb muss zur Person („'+m[1]+'“) passen.',expected.join(' / '));
+ }
+ // A simple nominal subject at sentence start before an unambiguously intransitive verb.
+ const subjectVerb='(?:ist|sind|war|waren|bleibt|bleiben|blieb|blieben|wird|werden|bellt|bellen|bellte|bellten|schläft|schlafen|schlief|schliefen|liegt|liegen|lag|lagen|steht|stehen|stand|standen|sitzt|sitzen|saß|saßen|kommt|kommen|kam|kamen|geht|gehen|ging|gingen|rennt|rennen|rannte|rannten|weint|weinen|weinte|weinten|lacht|lachen|lachte|lachten|fliegt|fliegen|flog|flogen|fällt|fallen|fiel|fielen)';
+ const nominalSubject=new RegExp('(?:^|[.!?;]\\s+)('+articlePattern+')\\s+(\\p{L}+)\\s+('+subjectVerb+')\\b','giu');
+ const nounVerbPairs=[['ist','sind'],['war','waren'],['bleibt','bleiben'],['blieb','blieben'],['wird','werden'],['bellt','bellen'],['bellte','bellten'],['schläft','schlafen'],['schlief','schliefen'],['liegt','liegen'],['lag','lagen'],['steht','stehen'],['stand','standen'],['sitzt','sitzen'],['saß','saßen'],['kommt','kommen'],['kam','kamen'],['geht','gehen'],['ging','gingen'],['rennt','rennen'],['rannte','rannten'],['weint','weinen'],['weinte','weinten'],['lacht','lachen'],['lachte','lachten'],['fliegt','fliegen'],['flog','flogen'],['fällt','fallen'],['fiel','fielen']];
+ for(const m of s.matchAll(nominalSubject)){
+   const art=m[1],noun=m[2],v=m[3],analyses=(spNouns.get(noun.toLowerCase())||[]);if(!analyses.length)continue;
+   const start=m.index+m[0].indexOf(art),end=m.index+m[0].lastIndexOf(v);
+   const phraseEnd=start+art.length+m[0].slice(m[0].indexOf(art)+art.length).match(/^\s*/)[0].length+noun.length;
+   caseCheck(art,noun,start,phraseEnd,'Nominativ','Das Subjekt steht im Nominativ.');
+   const nom=analyses.filter(f=>f.nom.toLowerCase()===noun.toLowerCase()&&requestedArticle(art,f.g,'Nominativ')===art.toLowerCase());
+   if(!nom.length)continue;const pair=nounVerbPairs.find(a=>a.includes(v.toLowerCase()));if(!pair)continue;
+   const expected=[...new Set(nom.map(f=>pair[f.g==='p'?1:0]))];if(!expected.includes(v.toLowerCase()))add(end,end+v.length,'grammar','Prüfe, ob das Subjekt im Singular oder Plural steht und ob das Verb dazu passt.',expected.join(' / '));
+ }
+ // Frequent confusions that depend on the neighbouring words.
+ for(const m of s.matchAll(/\b(ihr)\s+seit\b/giu))add(m.index+m[0].length-4,m.index+m[0].length,'grammar','„seid“ ist eine Form von „sein“. „seit“ bezeichnet eine Zeit.','seid');
+ for(const m of s.matchAll(/\bseid\s+(gestern|heute|montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag|letzter|letztem|letzten|einer|einem|zwei|drei|vielen|kurzem|langem)\b/giu))add(m.index,m.index+4,'spelling','Für einen Zeitpunkt oder Zeitraum benutzt man „seit“.',sameCase('seit',m[0].slice(0,4)));
+ for(const m of s.matchAll(/\b(?:glaube|denke|hoffe|weiß|wusste|finde|merke|sagte|sagt|glaubt|denkt|hofft|meinte|meint|verstehe|versteht|sehe|sieht)\s*,?\s+(das)\s+(ich|du|er|sie|es|wir|ihr|man)\b/giu)){
+   const p=m.index+m[0].lastIndexOf(m[1]);add(p,p+3,'spelling','Mit einem Nebensatz nach „'+m[0].split(/\s|,/)[0]+'“ schreibt man die Konjunktion „dass“.','dass');
+   if(!m[0].includes(','))add(p,p+3,'punctuation','Vor dem dass-Nebensatz steht ein Komma.','…, dass …');
+ }
+ for(const m of s.matchAll(/\b(weil|obwohl|dass|wenn|nachdem|bevor)\s+(ich|du|er|sie|es|wir|ihr|man)\s+(bin|bist|ist|sind|seid|war|warst|waren|wart|habe|hast|hat|haben|habt|hatte|hatten|kann|kannst|können|könnt|muss|musst|müssen|müsst|will|willst|wollen|wollt|werde|wird|werden)\s+([^,.!?;\n]{2,100})(?=[,.!?;\n]|$)/giu)){
+   const rest=m[4].trim();
+   if(!rest||/\b(?:und|oder|aber|denn|sondern|weil|dass|wenn|obwohl)\b/i.test(rest))continue;
+   const pos=m.index+m[0].indexOf(m[3],m[1].length+m[2].length);add(pos,m.index+m[0].trimEnd().length,'grammar','Im Nebensatz mit „'+m[1]+'“ steht das finite Verb normalerweise am Ende.',rest+' '+m[3]);
+ }
+ // Missing commas before common subordinating conjunctions inside a sentence.
+ for(const m of s.matchAll(/([\p{L}\p{N}])([ \t]+)(weil|dass|obwohl|sodass|wenn|nachdem|bevor|ob)(?=\s+\p{L})/giu)){
+   const p=m.index+m[1].length+m[2].length,connector=m[3].toLowerCase(),before=s.slice(0,p).trimEnd();
+   if(/(?:\b(?:und|oder|als|auch|egal|so|außer|nur|selbst|insbesondere|ob|wenn|dass|weil|bevor|nachdem|obwohl))$/i.test(before))continue;
+   add(p,p+m[3].length,'punctuation','Vor dem Nebensatz mit „'+connector+'“ steht normalerweise ein Komma.','…, '+connector+' …');
+ }
+ const frontFinite=new Set([...finite,'komme','kommt','kam','kamen','wollte','wollten','durfte','durften','konnte','konnten','musste','mussten','gegessen','ging','gings','gingen','ankomme','ankommt','aufhöre','aufhört','anfange','anfängt','begann','beginnt']);
+ const canMain=new Set([...finite,'ging','gingen','kam','kamen','sagte','sagten','wollte','wollten','nahm','nahmen','blieb','blieben','begann','begannen','freute','freuten','spielte','spielten','lief','liefen','fand','fanden','dachte','dachten','half','halfen','fragte','fragten','fuhr','fuhren','stand','standen']);
+ for(const m of s.matchAll(/(?:^|[.!?]\s+)(Wenn|Als|Weil|Obwohl|Nachdem|Bevor|Während)\s+([^,.!?;\n]{4,120})/gu)){
+   const phrase=m[2],tokens=[...phrase.matchAll(/\p{L}+/gu)];
+   for(let i=1;i+2<tokens.length;i++){
+     if(frontFinite.has(tokens[i][0].toLowerCase())&&canMain.has(tokens[i+1][0].toLowerCase())&&/^(ich|du|er|sie|es|wir|ihr|man)$/i.test(tokens[i+2][0])){
+       const p=m.index+m[0].indexOf(phrase)+tokens[i+1].index;add(p,p+tokens[i+1][0].length,'punctuation','Nach dem Nebensatz am Satzanfang steht ein Komma.','…, '+tokens[i+1][0]+' …');break;
+     }
+   }
+ }
+ // Accidental duplicated words; phrase-level stylistic feedback is deliberately non-judgmental.
+ for(let i=1;i<words.length;i++){const a=words[i-1],b=words[i];
+   if(a[0].toLowerCase()===b[0].toLowerCase()&&/^[ \t]+$/.test(s.slice(a.index+a[0].length,b.index))&&!/^(sehr|ganz|ja|nein|so|die|der|den|dem|dass|und|wenn)$/i.test(b[0])){
+    add(b.index,b.index+b[0].length,'style','Dieses Wort steht direkt zweimal hintereinander. Prüfe, ob die Wiederholung beabsichtigt ist.','Einmal „'+a[0]+'“ reicht meistens.');
+   }
+ }
+ for(const m of s.matchAll(/[\p{L}\p{N}]\s+[,.!?;](?=\s|$)/gu)){add(m.index,m.index+m[0].length,'punctuation','Vor diesem Satzzeichen steht normalerweise kein Leerzeichen.',m[0].replace(/\s+/g,''))}
+ if(wordCountOf(s)>7&&/\p{L}\s*$/u.test(s)){const m=s.match(/\p{L}+\s*$/u);add(m.index,m.index+m[0].trimEnd().length,'punctuation','Am Ende eines vollständigen Satzes fehlt wahrscheinlich ein Satzzeichen.',m[0].trim()+'.')}
+ // A long sentence is an invitation to reread, not an alleged grammatical error.
+ for(const m of s.matchAll(/[^.!?\n]+[.!?]?/g)){
+   if(wordCountOf(m[0])>=37){const w=m[0].match(/\S+/);if(w)add(m.index+w.index,m.index+w.index+w[0].length,'style','Dieser Satz ist sehr lang. Lies ihn noch einmal und prüfe, ob zwei kürzere Sätze verständlicher wären.')}
+ }
+ return out.sort((a,b)=>a.start-b.start||a.end-b.end||a.type.localeCompare(b.type));
+}
+
+function writingMarkedText(original,findings){
+ const boundaries=[...new Set([0,original.length,...findings.flatMap(x=>[x.start,x.end])])].sort((a,b)=>a-b);
+ let result='';
+ for(let i=0;i<boundaries.length-1;i++){
+   const from=boundaries[i],to=boundaries[i+1],fragment=original.slice(from,to);
+   const active=findings.map((x,j)=>({x,j})).filter(({x})=>x.start<=from&&x.end>=to).sort((a,b)=>(a.x.end-a.x.start)-(b.x.end-b.x.start)||a.j-b.j);
+   if(!active.length){result+=esc(fragment);continue}
+   const primary=active[0],cat=writeCategories[primary.x.type];
+   result+='<button type="button" class="write-mark mark-'+esc(cat.color)+'" data-issue="'+primary.j+'" aria-label="'+esc(fragment+' – '+[...new Set(active.map(a=>writeCategories[a.x.type].label))].join(', ')+'; Hinweis ansehen')+'">'+esc(fragment)+'</button>';
+ }
+ return result
+}
+function writingReviewMarkup(original,findings){
+ const count=(type)=>findings.filter(x=>x.type===type).length;
+ return '<div class="write-review-head"><div><h2>Deine Textlupe</h2><p class="notice">'+(findings.length?'Lies die markierten Stellen. Versuche sie zuerst selbst zu verbessern.':'Die Textlupe hat keine der bekannten Fehlerstellen gefunden. Lies deinen Text trotzdem noch einmal.')+'</p></div><strong class="write-total">'+findings.length+' '+(findings.length===1?'Hinweis':'Hinweise')+'</strong></div>'+
+  '<div class="write-legend">'+Object.entries(writeCategories).map(([k,v])=>'<span class="write-legend-item mark-'+esc(v.color)+'"><b>'+count(k)+'</b> '+esc(v.label)+'</span>').join('')+'</div>'+
+  '<div class="write-preview" lang="de-DE" aria-label="Dein Text mit markierten Stellen">'+writingMarkedText(original,findings)+'</div>'+
+  (findings.length?'<div class="write-issue-list">'+findings.map((q,i)=>{
+    const cat=writeCategories[q.type];
+    return '<article class="write-issue" id="writeIssue'+i+'" tabindex="-1"><div class="write-issue-top"><span class="write-category mark-'+esc(cat.color)+'">'+esc(cat.label)+'</span><button type="button" class="write-jump" data-jump="'+i+'">Im Text bearbeiten</button></div><p class="write-issue-original">„'+esc(q.original)+'“</p><p>'+esc(q.msg)+'</p>'+(q.suggestion?'<details class="write-suggestion"><summary>Vorschlag ansehen</summary><p>'+esc(q.suggestion)+'</p></details>':'')+'</article>';
+  }).join('')+'</div>':'')+
+  '<p class="notice write-check-note">Die Textlupe prüft häufige Fehler mit lokalen Regeln, aber nicht die gesamte deutsche Sprache. Markierungen sind Hinweise, keine Schulnote. Namen und unbekannte Wörter werden nicht als falsch bewertet. Die Rechtschreibprüfung des Browsers kann zusätzliche Wörter unterstreichen.</p>';
+}
+function writePage(){
+ session=null;
+ const topicIndex=Number.isInteger(data.writingTopic)&&writeTopics[data.writingTopic]?data.writingTopic:0;
+ setView('write',`<div class="page-title"><div class="eyebrow" style="color:var(--green)">Schreibwerkstatt</div><h1>Schreiben und verbessern.</h1><p>Schreibe einen eigenen Text. Entdecke mögliche Fehler und verbessere sie Schritt für Schritt.</p></div>
+ <section class="panel writing-panel"><div class="write-heading"><div><h2>Dein Text</h2><p class="notice">Ziel: 80–120 Wörter. Plane einen Anfang, einen Hauptteil und einen Schluss.</p></div><div class="write-word-stat"><strong id="wordcount">0 Wörter</strong><small id="wordGoalMsg">Noch 80 Wörter bis zum Ziel</small></div></div>
+ <div class="write-progress" role="progressbar" id="writeGoalBar" aria-label="Wortziel" aria-valuemin="0" aria-valuemax="120" aria-valuenow="0"><div id="writeWordFill"></div><span class="write-goal-line" aria-hidden="true"></span></div>
+ <label class="setting write-topic-label">Worüber möchtest du schreiben?<select id="writingTopic">${writeTopics.map((t,i)=>'<option value="'+i+'" '+(i===topicIndex?'selected':'')+'>'+esc(t.title)+'</option>').join('')}</select></label>
+ <p class="write-task" id="writingTask">${esc(writeTopics[topicIndex].task)}</p><p class="notice">Versuche, verschiedene Satzanfänge, passende Artikel und mindestens einen Nebensatz mit „weil“ oder „wenn“ zu verwenden.</p>
+ <label class="sr" for="draft">Dein Text</label><textarea class="writebox writing-draft" id="draft" lang="de-DE" spellcheck="true" autocorrect="off" autocomplete="off" placeholder="Beginne hier mit deinem Text …">${esc(data.draft)}</textarea>
+ <div class="controls write-actions"><button class="btn grow" id="checkWriting">Text prüfen →</button><button class="btn secondary" id="readDraft">▷ Vorlesen</button><button class="btn secondary" id="clearDraft">Neuen Text beginnen</button></div><p class="notice">Dein Text wird lokal gespeichert. Die Textlupe sendet den Text nicht an einen Server. Die Rechtschreibprüfung des Browsers hängt von dessen Einstellungen ab.</p>
+ </section>
+ <section class="panel write-review" id="writeReview" aria-label="Textlupe" hidden></section>
+ <section class="panel write-selfcheck"><h2>Meine Checkliste</h2><p class="notice">Lies deinen Text noch einmal langsam und hake die Punkte ab.</p>
+ <div class="write-check-grid">${checks.map((c,i)=>'<label class="checkitem"><input type="checkbox" data-check="'+i+'" '+(data.checks.includes(i)?'checked':'')+'><span>'+esc(c)+'</span></label>').join('')}</div>
+ <div class="progress" style="margin-top:18px"><div id="writeProgress" style="width:${100*data.checks.length/checks.length}%"></div></div><p class="notice" id="checkCount">${data.checks.length} von ${checks.length} Punkten überprüft</p><button class="btn soft" id="detective">Fehlerdetektiv üben →</button></section>`);
+ const ta=document.getElementById('draft'),review=document.getElementById('writeReview');
+ const wordCount=()=>{
+   const n=wordCountOf(ta.value),within=n>=writingGoal.min&&n<=writingGoal.max;
+   document.getElementById('wordcount').textContent=n+(n===1?' Wort':' Wörter');
+   const msg=document.getElementById('wordGoalMsg');msg.textContent=n<writingGoal.min?'Noch '+(writingGoal.min-n)+' Wörter bis zum Ziel':within?'Sehr gut! Im Zielbereich.':'Etwas länger als geplant – lies noch einmal auf Verständlichkeit.';
+   msg.classList.toggle('goal-achieved',within);
+   document.getElementById('writeWordFill').style.width=Math.min(100,n/writingGoal.max*100)+'%';
+   document.getElementById('writeWordFill').classList.toggle('goal-complete',n>=writingGoal.min);
+   document.getElementById('writeGoalBar').setAttribute('aria-valuenow',String(Math.min(n,writingGoal.max)));
+   document.getElementById('checkWriting').disabled=!n;
+   document.getElementById('readDraft').disabled=!n;
+ };
+ wordCount();
+ document.getElementById('writingTopic').onchange=e=>{const i=Number(e.target.value);data.writingTopic=writeTopics[i]?i:0;document.getElementById('writingTask').textContent=writeTopics[data.writingTopic].task;save()};
+ function resetChecks(){
+   if(!data.checks.length)return;data.checks=[];document.querySelectorAll('[data-check]').forEach(x=>x.checked=false);
+   document.getElementById('writeProgress').style.width='0%';document.getElementById('checkCount').textContent='0 von '+checks.length+' Punkten überprüft';
+ }
+ ta.oninput=()=>{data.draft=ta.value;resetChecks();save();wordCount();
+    if(!review.hidden){review.innerHTML='<h2>Deine Textlupe</h2><p class="notice">Du hast den Text geändert. Prüfe ihn erneut, damit die Markierungen aktuell sind.</p><button class="btn secondary" id="recheckWriting">Erneut prüfen →</button>';on('recheckWriting',runReview);}
+ };
+ function runReview(){
+   if(!wordCountOf(ta.value))return;
+   const original=ta.value,findings=analyseWriting(original);review.hidden=false;
+   review.innerHTML=writingReviewMarkup(original,findings);
+   review.querySelectorAll('[data-issue]').forEach(btn=>btn.onclick=()=>{const el=document.getElementById('writeIssue'+btn.dataset.issue);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.focus({preventScroll:true})}});
+   review.querySelectorAll('[data-jump]').forEach(btn=>btn.onclick=()=>{if(ta.value!==original){runReview();return}const item=findings[Number(btn.dataset.jump)];ta.scrollIntoView({behavior:'smooth',block:'center'});ta.focus({preventScroll:true});ta.setSelectionRange(item.start,item.end)});
+   review.scrollIntoView({behavior:'smooth',block:'start'});
+ }
+ on('checkWriting',runReview);
+ document.querySelectorAll('[data-check]').forEach(b=>b.onchange=()=>{data.checks=[...document.querySelectorAll('[data-check]:checked')].map(e=>+e.dataset.check);save();document.getElementById('writeProgress').style.width=100*data.checks.length/checks.length+'%';document.getElementById('checkCount').textContent=data.checks.length+' von '+checks.length+' Punkten überprüft'});
+ on('readDraft',()=>{if(ta.value.trim())speak(ta.value)});
+ on('clearDraft',()=>{if(!ta.value.trim()||confirm('Den aktuellen Text und die Checkliste löschen?')){data.draft='';data.checks=[];save();writePage()}});
+ on('detective',()=>modulePage('text'));
+}
+
 function navigate(fn){if(session&&session.results.length<session.items.length&&session.results.length>0&&!confirm('Training verlassen? Bearbeitete Aufgaben bleiben gespeichert.'))return;fn()}
 document.getElementById('brand').onclick=()=>navigate(home);on('timeLink',()=>navigate(statsPage));const nav={home,review:reviewPage,stats:statsPage,write:writePage};document.querySelectorAll('[data-nav]').forEach(b=>b.onclick=()=>navigate(nav[b.dataset.nav]));home();
 </script></body></html>
